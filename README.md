@@ -6,7 +6,7 @@ GIU BINF 503 AI in Business coursework project. This is a standalone AI project 
 
 `data/ebdnb-synthetic-bookings-v1.csv` contains 2,000 deterministic, team-generated synthetic booking records with 53 fields. All guest/listing IDs are fictional; there are no real guest names, contact details, account identifiers, or payment records. The team reports that the TA approved the synthetic dataset. It is not a public benchmark or a sample of actual marketplace activity.
 
-The submitted dataset link is the CSV in the public project repository. Retain the TA confirmation with the course submission.
+This GitHub repository is currently private. The TA will need repository access to open the CSV; do not submit its link until access is arranged. Retain the TA confirmation with the course submission.
 
 ## Analysis
 
